@@ -39,7 +39,7 @@ ninja.data = [{
               },
             },{id: "post-ways-to-make-rl-training-data-without-people-writing-it",
         
-          title: "Ways to make RL training data without people writing it",
+          title: "Ways to make RL training data without people writing it?",
         
         description: "Post-training for LLM runs on tasks with verifiable solution, and often someone usually has to write those tasks.",
         section: "Posts",
