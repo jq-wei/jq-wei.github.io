@@ -37,7 +37,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/blog/";
               },
-            },{id: "post-post-train-with-skyrl-build-model-and-basic-training-loop",
+            },{id: "post-ways-to-make-rl-training-data-without-people-writing-it",
+        
+          title: "Ways to make RL training data without people writing it",
+        
+        description: "Post-training for LLM runs on tasks with verifiable solution, and often someone usually has to write those tasks.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/ways-to-make-rl-training-data-without-people-writing-it/";
+          
+        },
+      },{id: "post-post-train-with-skyrl-build-model-and-basic-training-loop",
         
           title: "Post-train with SkyRL: Build Model and Basic Training Loop",
         
