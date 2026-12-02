@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Ways to make RL training data without people writing it"
+title: "Ways to make RL training data without people writing it?"
 date: 2026-12-02 15:00:00 +0100
 description: "Post-training for LLM runs on tasks with verifiable solution, and often someone usually has to write those tasks."
 tags: reinforcement-learning post-training self-play synthetic-environments llm
@@ -51,7 +51,7 @@ On Qwen2.5-7B-Coder, the result averages 61.6 on coding benchmarks and 39.1 on m
 
 [Agent World Model](https://arxiv.org/abs/2602.10090) (Wang et al., 2026, from Snowflake and UNC Chapel Hill) goes after multi-turn tool use. GPT-5 writes 1,000 application scenarios from 100 domain names, ten tasks for each, a SQLite database behind each app (about 18 tables on average), and Python code that exposes the app as MCP tools, about 35 per app. Code that fails is rewritten with its error message, up to five times.
 
-![Screenshot 2026-12-02 at 15.42.43.png]({{ '/assets/img/ways-to-make-rl-training-data/Screenshot_2026-12-02_at_15.42.43.png' | relative_url }})
+<img src="/assets/img/ways-to-make-rl-training-data/Screenshot_2026-12-02_at_15.42.43.png" width="80%" alt="Screenshot 2026-12-02 at 15.42.43.png">
 
 A rollout that breaks the output format stops with a reward of -1. Otherwise GPT-5 acts as the judge, reading the trajectory together with the difference between the database before and after:
 
